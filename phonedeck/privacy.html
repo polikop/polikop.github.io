@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PhoneDeck – Zásady ochrany osobních údajů / Privacy Policy</title>
+<style>
+ body{font-family:system-ui,Segoe UI,Roboto,sans-serif;max-width:820px;margin:0 auto;padding:24px;line-height:1.55;color:#1d2230;background:#fff}
+ h1{font-size:1.6em} h2{font-size:1.15em;margin-top:1.6em}
+ table{border-collapse:collapse;width:100%} th,td{border:1px solid #ccd;padding:6px 8px;text-align:left;vertical-align:top}
+ nav a{margin-right:12px} hr{margin:40px 0} code{background:#f2f3f7;padding:1px 4px;border-radius:4px}
+</style>
+</head>
+<body>
+<nav><a href="#cs">Čeština</a><a href="#en">English</a></nav>
+<section id="cs" lang="cs">
+<h1>Zásady ochrany osobních údajů – PhoneDeck</h1>
+<p><strong>Účinnost od: 19. 12. 2026</strong></p>
+<p>PhoneDeck je aplikace pro Android, která z telefonu dělá ovládací panel počítače. Skládá se ze dvou částí: aplikace v telefonu a programu PhoneDeck pro Windows (dále „program pro PC“). Tyto zásady popisují, jaká data aplikace a program pro PC zpracovávají.</p>
+<h2>1. Kdo je správce</h2>
+<p>Vývojář aplikace PhoneDeck. Kontakt: <strong>marset2787@gmail.com</strong></p>
+<h2>2. Spojení telefonu s počítačem (jen lokálně)</h2>
+<ul>
+<li>Telefon komunikuje s programem pro PC <strong>výhradně přes kabel USB</strong> (ladění USB, <code>adb reverse</code>) na adrese <code>localhost</code>. Tato komunikace nejde přes internet ani přes servery vývojáře.</li>
+<li>Přes toto spojení se přenáší: ovládací panel, údaje o vytížení počítače (CPU, GPU, RAM, síť), náhled vybrané části obrazovky počítače, ovládání RGB osvětlení, hlasitosti a OBS.</li>
+<li><strong>Kamera a mikrofon</strong> (funkce „Kamera pro PC“, jen když ji výslovně zapnete): obraz a zvuk se posílají <strong>jen do vašeho počítače přes kabel USB</strong>. Nic se neukládá ani neodesílá jinam.</li>
+<li>Vývojář nemá žádný server a <strong>žádná z těchto dat nedostává</strong>.</li>
+</ul>
+<h2>3. Data uložená v telefonu</h2>
+<p>Aplikace si v telefonu ukládá jen nastavení: otočení displeje a čas, do kdy máte odemčené pokročilé funkce. Smažete je odinstalováním aplikace nebo vymazáním jejích dat.</p>
+<h2>4. Reklamy (Google AdMob) a souhlas (Google UMP)</h2>
+<p>Pokročilé funkce lze na 24 hodin odemknout zhlédnutím reklamy s odměnou. Reklamy zobrazuje <strong>Google AdMob</strong> (Google Ireland Limited / Google LLC). Při načítání reklam může sada Google Mobile Ads SDK shromažďovat a zpracovávat zejména:</p>
+<ul>
+<li><strong>reklamní identifikátor zařízení</strong> (Advertising ID) a další identifikátory zařízení,</li>
+<li><strong>IP adresu</strong> (z ní přibližnou polohu),</li>
+<li>informace o zařízení a aplikaci (model, verze systému, jazyk), interakce s reklamou, diagnostická data o pádech a výkonu.</li>
+</ul>
+<p>Tato data se používají pro zobrazení a měření reklam, prevenci podvodů a analytiku. V EHP, Spojeném království a Švýcarsku se před načtením reklam zobrazí <strong>formulář souhlasu Google (UMP)</strong>. Bez souhlasu se mohou zobrazovat jen nepersonalizované nebo omezené reklamy. Souhlas můžete kdykoli změnit v aplikaci: <strong>Nastavení → „Nastavení soukromí / souhlasu“</strong>. Reklamní identifikátor můžete také resetovat nebo smazat v nastavení Androidu (Google → Reklamy).</p>
+<p>Více: <a href="https://policies.google.com/technologies/partner-sites">Jak Google používá data z aplikací partnerů</a>, <a href="https://policies.google.com/privacy">Zásady ochrany soukromí Google</a>.</p>
+<h2>5. Internetové služby, které používá program pro PC</h2>
+<p>Program pro PC běží ve vašem počítači a přímo (ne přes vývojáře) kontaktuje tyto služby, jen pokud příslušnou funkci zapnete:</p>
+<table>
+<thead>
+<tr>
+<th>Funkce</th>
+<th>Služba</th>
+<th>Co se odesílá</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Počasí</td>
+<td>Open-Meteo (api.open-meteo.com)</td>
+<td>zeměpisná poloha vybraného města, při hledání název města</td>
+</tr>
+<tr>
+<td>Kalendář</td>
+<td>adresa .ics, kterou sami zadáte (např. Google Kalendář)</td>
+<td>běžný požadavek na stažení kalendáře</td>
+</tr>
+<tr>
+<td>Chat streamu</td>
+<td>Twitch, YouTube, Kick</td>
+<td>název kanálu (chat se jen čte, bez přihlášení)</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Přehled AI nástrojů</strong> (Claude Code, Codex) čte jen čísla o spotřebě z místních souborů ve vašem počítači a nikam je neodesílá. <strong>OBS</strong> se ovládá přes místní WebSocket v počítači; heslo k OBS zůstává v počítači.</p>
+<h2>6. Sdílení a prodej dat</h2>
+<p>Vývojář žádná osobní data neshromažďuje, neprodává ani nesdílí. Data uvedená v bodě 4 zpracovává Google jako samostatný správce / zpracovatel podle svých zásad.</p>
+<h2>7. Děti</h2>
+<p>Aplikace není určena dětem mladším 13 let (v EU mladším 16 let, pokud národní právo nestanoví jinak).</p>
+<h2>8. Vaše práva</h2>
+<p>Podle GDPR máte právo na přístup, opravu, výmaz, omezení zpracování, námitku a odvolání souhlasu a právo podat stížnost u dozorového úřadu (v ČR Úřad pro ochranu osobních údajů, www.uoou.cz). Protože vývojář žádná vaše data nemá, obracejte se ohledně reklamních dat na Google; s ostatním dotazy pište na <strong>marset2787@gmail.com</strong>.</p>
+<h2>9. Změny</h2>
+<p>Změny těchto zásad zveřejníme na této stránce s novým datem účinnosti.</p>
+</section>
+<hr>
+<section id="en" lang="en">
+<h1>Privacy Policy – PhoneDeck</h1>
+<p><strong>Effective date: 19 December 2026</strong></p>
+<p>PhoneDeck is an Android app that turns your phone into a control panel for your PC. It has two parts: the Android app and the free PhoneDeck program for Windows (the "PC program"). This policy explains what data they process.</p>
+<h2>1. Controller</h2>
+<p>The developer of PhoneDeck. Contact: <strong>marset2787@gmail.com</strong></p>
+<h2>2. Phone ↔ PC connection (local only)</h2>
+<ul>
+<li>The phone talks to the PC program <strong>only over a USB cable</strong> (USB debugging, <code>adb reverse</code>) on <code>localhost</code>. This traffic does not go over the internet or through any developer server.</li>
+<li>It carries: the control panel, PC load data (CPU, GPU, RAM, network), a preview of a selected part of your PC screen, and controls for RGB lighting, volume and OBS.</li>
+<li><strong>Camera and microphone</strong> ("Camera for PC", only when you turn it on): video and audio are sent <strong>only to your own PC over USB</strong>. Nothing is stored or sent anywhere else.</li>
+<li>The developer runs no server and <strong>receives none of this data</strong>.</li>
+</ul>
+<h2>3. Data stored on the phone</h2>
+<p>Only settings: screen orientation and until when advanced features are unlocked. Uninstalling the app or clearing its data removes them.</p>
+<h2>4. Ads (Google AdMob) and consent (Google UMP)</h2>
+<p>Advanced features can be unlocked for 24 hours by watching a rewarded ad served by <strong>Google AdMob</strong>. When loading ads, the Google Mobile Ads SDK may collect and process in particular:</p>
+<ul>
+<li>the device <strong>advertising ID</strong> and other device identifiers,</li>
+<li>the <strong>IP address</strong> (and approximate location derived from it),</li>
+<li>device and app information (model, OS version, language), ad interactions, and crash/performance diagnostics.</li>
+</ul>
+<p>Google uses this data to serve and measure ads, prevent fraud and for analytics. In the EEA, the UK and Switzerland, the <strong>Google consent form (UMP)</strong> is shown before ads are requested. You can change your choice at any time in the app: <strong>Settings → "Privacy / consent settings"</strong>. You can also reset or delete your advertising ID in Android settings (Google → Ads).</p>
+<p>More: <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a>, <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+<h2>5. Internet services used by the PC program</h2>
+<p>The PC program runs on your computer and contacts these services directly (not through the developer), only if you enable the feature:</p>
+<table>
+<thead>
+<tr>
+<th>Feature</th>
+<th>Service</th>
+<th>What is sent</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Weather</td>
+<td>Open-Meteo (api.open-meteo.com)</td>
+<td>coordinates of the chosen city; the city name when searching</td>
+</tr>
+<tr>
+<td>Calendar</td>
+<td>the .ics address you enter (e.g. Google Calendar)</td>
+<td>a normal request to download the calendar</td>
+</tr>
+<tr>
+<td>Stream chat</td>
+<td>Twitch, YouTube, Kick</td>
+<td>the channel name (chat is read-only, no login)</td>
+</tr>
+</tbody>
+</table>
+<p>The <strong>AI overview</strong> (Claude Code, Codex) only reads usage numbers from local files on your PC and sends them nowhere. <strong>OBS</strong> is controlled through a local WebSocket; the OBS password stays on your PC.</p>
+<h2>6. Sharing and sale of data</h2>
+<p>The developer does not collect, sell or share any personal data. The data in section 4 is processed by Google under its own policies.</p>
+<h2>7. Children</h2>
+<p>The app is not directed at children under 13 (under 16 in the EU unless national law says otherwise).</p>
+<h2>8. Your rights</h2>
+<p>Under the GDPR you have the right of access, rectification, erasure, restriction, objection, withdrawal of consent, and the right to lodge a complaint with a supervisory authority. Since the developer holds no data about you, contact Google about advertising data; for anything else write to <strong>marset2787@gmail.com</strong>.</p>
+<h2>9. Changes</h2>
+<p>Changes will be published on this page with a new effective date.</p>
+</section>
+</body>
+</html>

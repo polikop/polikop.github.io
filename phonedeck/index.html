@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PhoneDeck pro PC – stažení zdarma</title>
+<style>
+  :root { --bg:#0d0f14; --card:#161a22; --line:#262c3a; --text:#e9edf5; --muted:#8a93a6; --accent:#ff8a3d; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font-family: system-ui, Segoe UI, Roboto, sans-serif; line-height: 1.55; }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 32px 20px 48px; }
+  h1 { font-size: 30px; margin: 0 0 6px; }
+  .lead { color: var(--muted); margin: 0 0 26px; font-size: 17px; }
+  .dl { display: inline-block; background: var(--accent); color: #111; font-weight: 800; font-size: 18px; text-decoration: none;
+        padding: 16px 26px; border-radius: 14px; }
+  .note { color: var(--muted); font-size: 14px; margin-top: 10px; }
+  .step { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 16px 18px; margin: 12px 0; display: flex; gap: 14px; }
+  .n { width: 32px; height: 32px; flex: none; border-radius: 50%; background: var(--accent); color: #111; font-weight: 800;
+       display: flex; align-items: center; justify-content: center; }
+  h2 { font-size: 20px; margin: 34px 0 8px; }
+  a { color: var(--accent); }
+  footer { color: var(--muted); font-size: 13px; margin-top: 40px; border-top: 1px solid var(--line); padding-top: 14px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>PhoneDeck pro PC</h1>
+  <p class="lead">Bezplatný program pro Windows, který propojí aplikaci PhoneDeck v telefonu s počítačem. / Free Windows companion for the PhoneDeck Android app.</p>
+
+  <a class="dl" href="https://github.com/polikop/phonedeck/releases/latest" download>⬇ Stáhnout PhoneDeck.exe</a>
+  <div class="note">Windows 10 / 11 (64bit) · zdarma · cca 65 MB</div>
+
+  <h2>Instalace</h2>
+  <div class="step"><div class="n">1</div><div>Stáhni <b>PhoneDeck.exe</b> tlačítkem výše a spusť ho (dvojklik ve složce <i>Stažené soubory</i>).</div></div>
+  <div class="step"><div class="n">2</div><div>Windows se zeptá na povolení – potvrď <b>Ano</b>. Pokud se objeví modré okno <i>„Systém Windows ochránil váš počítač“</i>, klikni na <b>Další informace → Přesto spustit</b>.</div></div>
+  <div class="step"><div class="n">3</div><div>PhoneDeck se sám nainstaluje do složky uživatele a bude se spouštět po přihlášení do Windows. Na konci ukáže hlášku, že je hotovo.</div></div>
+  <div class="step"><div class="n">4</div><div>V telefonu zapni <b>Ladění USB</b> (Nastavení → O telefonu → 7× ťukni na <i>Číslo sestavení</i> → Pro vývojáře → Ladění USB), připoj ho kabelem a potvrď <i>Povolit ladění USB</i>. Panel v aplikaci naskočí sám.</div></div>
+
+  <h2>Odinstalace</h2>
+  <p>Spusť v příkazovém řádku <code>%LOCALAPPDATA%\PhoneDeck\PhoneDeck.exe --uninstall</code>.</p>
+
+  <h2>English</h2>
+  <p>Download <b>PhoneDeck.exe</b>, run it and confirm the Windows prompt (on a SmartScreen warning click <i>More info → Run anyway</i>). It installs itself and starts with Windows. Then enable USB debugging on your phone, connect the cable and allow debugging – the panel opens automatically.</p>
+
+  <footer>
+    <a href="privacy.html">Zásady ochrany osobních údajů / Privacy policy</a> ·
+    PhoneDeck pro PC obsahuje software třetích stran (OpenRGB – GPL-2.0, adb – Apache-2.0); viz THIRD_PARTY_NOTICES.txt.
+  </footer>
+</div>
+</body>
+</html>
