@@ -15,20 +15,22 @@
 <nav><a href="#cs">Čeština</a><a href="#en">English</a></nav>
 <section id="cs" lang="cs">
 <h1>Zásady ochrany osobních údajů – PhoneDeck</h1>
-<p><strong>Účinnost od: 23. 12. 2026</strong></p>
+<p><strong>Účinnost od: 24. 12. 2026</strong></p>
 <p>PhoneDeck je aplikace pro Android, která z telefonu dělá ovládací panel počítače. Skládá se ze dvou částí: aplikace v telefonu a programu PhoneDeck pro Windows (dále „program pro PC“). Tyto zásady popisují, jaká data aplikace a program pro PC zpracovávají.</p>
 <h2>1. Kdo je správce</h2>
 <p>Vývojář aplikace PhoneDeck. Kontakt: <strong>marset2787@gmail.com</strong></p>
 <h2>2. Spojení telefonu s počítačem (jen lokálně)</h2>
 <ul>
-<li>Telefon komunikuje s programem pro PC <strong>výhradně přes kabel USB</strong> (ladění USB, <code>adb reverse</code>) na adrese <code>localhost</code>. Tato komunikace nejde přes internet ani přes servery vývojáře.</li>
+<li>Telefon komunikuje s programem pro PC <strong>přes kabel USB</strong> (ladění USB, <code>adb reverse</code>), nebo když si to zapnete a telefon spárujete, <strong>přes vaši Wi-Fi či Bluetooth</strong>. Bezdrátové spojení je šifrované (TLS) a počítač přijme jen spárované telefony; párovací klíč zůstává jen v telefonu a v počítači a spárování kdykoli zrušíte. Tato komunikace nejde přes internet ani přes servery vývojáře.</li>
 <li>Přes toto spojení se přenáší: ovládací panel, údaje o vytížení počítače (CPU, GPU, RAM, síť), náhled vybrané části obrazovky počítače, ovládání RGB osvětlení, hlasitosti a OBS.</li>
-<li><strong>Kamera a mikrofon</strong> (funkce „Kamera pro PC“, jen když ji výslovně zapnete): obraz a zvuk se posílají <strong>jen do vašeho počítače přes kabel USB</strong>. Nic se neukládá ani neodesílá jinam.</li>
-<li><strong>Nahrávání makra</strong> (jen když ho v telefonu spustíte): program pro PC po dobu nahrávání zaznamenává klávesy stisknuté na klávesnici počítače, abyste je mohli uložit jako makro. Zaznamenávají se všechny klávesy ve všech programech, proto při nahrávání nezadávejte hesla. Nahrávání skončí, když ho zastavíte, nejpozději po 2 minutách. Klávesy se posílají jen do vašeho telefonu přes kabel USB a uloží se jen do nastavení ve vašem počítači, pokud makro uložíte. Mimo nahrávání se klávesnice nesleduje.</li>
+<li><strong>Kamera a mikrofon</strong> (funkce „Kamera pro PC“, jen když ji výslovně zapnete): obraz a zvuk se posílají <strong>jen do vašeho počítače</strong> (kabelem USB nebo přes Wi-Fi). Nic se neukládá ani neodesílá jinam.</li>
+<li><strong>Nahrávání makra</strong> (jen když ho v telefonu spustíte): program pro PC po dobu nahrávání zaznamenává klávesy stisknuté na klávesnici počítače, abyste je mohli uložit jako makro. Zaznamenávají se všechny klávesy ve všech programech, proto při nahrávání nezadávejte hesla. Nahrávání skončí, když ho zastavíte, nejpozději po 2 minutách. Klávesy se posílají jen do vašeho telefonu a uloží se jen do nastavení ve vašem počítači, pokud makro uložíte. Mimo nahrávání se klávesnice nesleduje.</li>
+<li><strong>Kalendář z telefonu</strong> (jen když ho zapnete a dáte aplikaci povolení): aplikace čte události z kalendářů v telefonu (název, čas, místo) na 30 dní dopředu a posílá je <strong>jen do vašeho počítače</strong>, kabelem USB nebo šifrovaně přes Wi-Fi, i když je aplikace zavřená, aby je ukázal panel. Ukládají se jen ve vašem počítači. Když funkci vypnete, z počítače se smažou.</li>
+<li><strong>Připojení kalendáře odkazem</strong> (jen po stisku tlačítka): program pro PC nejvýš 5 minut sleduje schránku Windows a použije z ní jen odkaz na kalendář. Při volbě „Jiný kalendář“ každý zkopírovaný odkaz otevře, aby zjistil, jestli je na něm kalendář. Jiný obsah schránky neukládá ani neposílá.</li>
 <li>Vývojář nemá žádný server a <strong>žádná z těchto dat nedostává</strong>.</li>
 </ul>
 <h2>3. Data uložená v telefonu</h2>
-<p>Aplikace si v telefonu ukládá jen nastavení: otočení displeje, rozložení obrazovek a čas, do kdy máte odemčené pokročilé funkce. Smažete je odinstalováním aplikace nebo vymazáním jejích dat.</p>
+<p>Aplikace si v telefonu ukládá jen nastavení: otočení displeje, rozložení obrazovek, čas, do kdy máte odemčené pokročilé funkce, údaj, zda máte koupené zrušení reklam, a údaje o spárovaném počítači (název, místní adresa, adresa Bluetooth, párovací klíč). Párovací QR kód čte skener ve službách Google Play; aplikace dostane jen jeho text a nepotřebuje k tomu kameru. Smažete je odinstalováním aplikace nebo vymazáním jejích dat.</p>
 <h2>4. Reklamy (Google AdMob) a souhlas (Google UMP)</h2>
 <p>Pokročilé funkce lze na 24 hodin odemknout zhlédnutím reklamy s odměnou. Reklamy zobrazuje <strong>Google AdMob</strong> (Google Ireland Limited / Google LLC). Při načítání reklam může sada Google Mobile Ads SDK shromažďovat a zpracovávat zejména:</p>
 <ul>
@@ -37,6 +39,7 @@
 <li>informace o zařízení a aplikaci (model, verze systému, jazyk), interakce s reklamou, diagnostická data o pádech a výkonu.</li>
 </ul>
 <p>Tato data se používají pro zobrazení a měření reklam, prevenci podvodů a analytiku. V EHP, Spojeném království a Švýcarsku se před načtením reklam zobrazí <strong>formulář souhlasu Google (UMP)</strong>. Bez souhlasu se mohou zobrazovat jen nepersonalizované nebo omezené reklamy. Souhlas můžete kdykoli změnit v aplikaci: <strong>Nastavení → „Nastavení soukromí / souhlasu“</strong>. Reklamní identifikátor můžete také resetovat nebo smazat v nastavení Androidu (Google → Reklamy).</p>
+<p>Reklamy lze natrvalo zrušit jednorázovým nákupem v aplikaci. Platbu zpracovává <strong>Google Play</strong> podle svých zásad; vývojář nedostává číslo karty ani jiné platební údaje. V Google Play Console vidí jen údaje o objednávce (například číslo objednávky, datum, cenu a zemi) a používá je pro vyřízení vrácení peněz, dotazů a pro účetnictví. Aplikace se Google Play ptá, zda je na vašem účtu nákup platný. Po nákupu se reklamy ani formulář souhlasu už nenačítají.</p>
 <p>Více: <a href="https://policies.google.com/technologies/partner-sites">Jak Google používá data z aplikací partnerů</a>, <a href="https://policies.google.com/privacy">Zásady ochrany soukromí Google</a>.</p>
 <h2>5. Internetové služby, které používá program pro PC</h2>
 <p>Program pro PC běží ve vašem počítači a přímo (ne přes vývojáře) kontaktuje tyto služby, jen pokud příslušnou funkci zapnete:</p>
@@ -73,31 +76,33 @@
 </table>
 <p><strong>Přehled AI nástrojů</strong> (Claude Code, Codex) čte jen čísla o spotřebě z místních souborů ve vašem počítači a nikam je neodesílá. <strong>OBS</strong> se ovládá přes místní WebSocket v počítači; heslo k OBS zůstává v počítači.</p>
 <h2>6. Sdílení a prodej dat</h2>
-<p>Vývojář žádná osobní data neshromažďuje, neprodává ani nesdílí. Data uvedená v bodě 4 zpracovává Google jako samostatný správce / zpracovatel podle svých zásad.</p>
+<p>Kromě údajů o objednávkách z Google Play (bod 4) vývojář žádná osobní data neshromažďuje. Žádná data neprodává ani nesdílí. Data uvedená v bodě 4 zpracovává Google jako samostatný správce / zpracovatel podle svých zásad.</p>
 <h2>7. Děti</h2>
 <p>Aplikace není určena dětem mladším 13 let (v EU mladším 16 let, pokud národní právo nestanoví jinak).</p>
 <h2>8. Vaše práva</h2>
-<p>Podle GDPR máte právo na přístup, opravu, výmaz, omezení zpracování, námitku a odvolání souhlasu a právo podat stížnost u dozorového úřadu (v ČR Úřad pro ochranu osobních údajů, www.uoou.cz). Protože vývojář žádná vaše data nemá, obracejte se ohledně reklamních dat na Google; s ostatním dotazy pište na <strong>marset2787@gmail.com</strong>.</p>
+<p>Podle GDPR máte právo na přístup, opravu, výmaz, omezení zpracování, námitku a odvolání souhlasu a právo podat stížnost u dozorového úřadu (v ČR Úřad pro ochranu osobních údajů, www.uoou.cz). Kromě údajů o objednávkách vývojář žádná vaše data nemá, proto se obracejte se ohledně reklamních dat na Google; s ostatním dotazy pište na <strong>marset2787@gmail.com</strong>.</p>
 <h2>9. Změny</h2>
 <p>Změny těchto zásad zveřejníme na této stránce s novým datem účinnosti.</p>
 </section>
 <hr>
 <section id="en" lang="en">
 <h1>Privacy Policy – PhoneDeck</h1>
-<p><strong>Effective date: 23 December 2026</strong></p>
+<p><strong>Effective date: 24 December 2026</strong></p>
 <p>PhoneDeck is an Android app that turns your phone into a control panel for your PC. It has two parts: the Android app and the free PhoneDeck program for Windows (the "PC program"). This policy explains what data they process.</p>
 <h2>1. Controller</h2>
 <p>The developer of PhoneDeck. Contact: <strong>marset2787@gmail.com</strong></p>
 <h2>2. Phone ↔ PC connection (local only)</h2>
 <ul>
-<li>The phone talks to the PC program <strong>only over a USB cable</strong> (USB debugging, <code>adb reverse</code>) on <code>localhost</code>. This traffic does not go over the internet or through any developer server.</li>
+<li>The phone talks to the PC program <strong>over a USB cable</strong> (USB debugging, <code>adb reverse</code>) or, if you turn it on and pair the phone, <strong>over your own Wi-Fi or Bluetooth</strong>. The wireless connection is encrypted (TLS) and the PC accepts only paired phones; the pairing key stays only on the phone and the PC, and you can remove a pairing at any time. This traffic does not go over the internet or through any developer server.</li>
 <li>It carries: the control panel, PC load data (CPU, GPU, RAM, network), a preview of a selected part of your PC screen, and controls for RGB lighting, volume and OBS.</li>
-<li><strong>Camera and microphone</strong> ("Camera for PC", only when you turn it on): video and audio are sent <strong>only to your own PC over USB</strong>. Nothing is stored or sent anywhere else.</li>
-<li><strong>Macro recording</strong> (only when you start it on the phone): while recording, the PC program captures the keys pressed on the PC keyboard so that you can save them as a macro. All keys in all programs are captured, so do not type passwords while recording. Recording ends when you stop it, after 2 minutes at the latest. The keys are sent only to your phone over USB and are stored only in the settings on your own PC, if you save the macro. The keyboard is not monitored outside of recording.</li>
+<li><strong>Camera and microphone</strong> ("Camera for PC", only when you turn it on): video and audio are sent <strong>only to your own PC</strong> (over USB or Wi-Fi). Nothing is stored or sent anywhere else.</li>
+<li><strong>Macro recording</strong> (only when you start it on the phone): while recording, the PC program captures the keys pressed on the PC keyboard so that you can save them as a macro. All keys in all programs are captured, so do not type passwords while recording. Recording ends when you stop it, after 2 minutes at the latest. The keys are sent only to your phone and are stored only in the settings on your own PC, if you save the macro. The keyboard is not monitored outside of recording.</li>
+<li><strong>Calendar from the phone</strong> (only when you turn it on and grant the permission): the app reads events from the calendars on the phone (title, time, place) up to 30 days ahead and sends them <strong>only to your own PC</strong>, over USB or encrypted over Wi-Fi, even when the app is closed, so that the panel can show them. They are stored only on your PC. Turning the feature off deletes them from the PC.</li>
+<li><strong>Connecting a calendar by link</strong> (only after you press the button): for up to 5 minutes the PC program watches the Windows clipboard and uses only a calendar link from it. With "Other calendar" it opens each link you copy to check whether there is a calendar at it. Other clipboard content is not stored or sent.</li>
 <li>The developer runs no server and <strong>receives none of this data</strong>.</li>
 </ul>
 <h2>3. Data stored on the phone</h2>
-<p>Only settings: screen orientation, the layout of your screens and until when advanced features are unlocked. Uninstalling the app or clearing its data removes them.</p>
+<p>Only settings: screen orientation, the layout of your screens, until when advanced features are unlocked, whether you have bought ad removal, and details of the paired PC (name, local address, Bluetooth address, pairing key). The pairing QR code is read by the scanner in Google Play services; the app receives only its text and does not need the camera for it. Uninstalling the app or clearing its data removes them.</p>
 <h2>4. Ads (Google AdMob) and consent (Google UMP)</h2>
 <p>Advanced features can be unlocked for 24 hours by watching a rewarded ad served by <strong>Google AdMob</strong>. When loading ads, the Google Mobile Ads SDK may collect and process in particular:</p>
 <ul>
@@ -106,6 +111,7 @@
 <li>device and app information (model, OS version, language), ad interactions, and crash/performance diagnostics.</li>
 </ul>
 <p>Google uses this data to serve and measure ads, prevent fraud and for analytics. In the EEA, the UK and Switzerland, the <strong>Google consent form (UMP)</strong> is shown before ads are requested. You can change your choice at any time in the app: <strong>Settings → "Privacy / consent settings"</strong>. You can also reset or delete your advertising ID in Android settings (Google → Ads).</p>
+<p>Ads can be removed permanently with a one-time in-app purchase. The payment is processed by <strong>Google Play</strong> under its own policies; the developer does not receive your card number or other payment details. In Google Play Console the developer only sees order information (such as the order number, date, price and country) and uses it to handle refunds, questions and accounting. The app asks Google Play whether your account has a valid purchase. After the purchase, ads and the consent form are no longer loaded.</p>
 <p>More: <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a>, <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
 <h2>5. Internet services used by the PC program</h2>
 <p>The PC program runs on your computer and contacts these services directly (not through the developer), only if you enable the feature:</p>
@@ -142,11 +148,11 @@
 </table>
 <p>The <strong>AI overview</strong> (Claude Code, Codex) only reads usage numbers from local files on your PC and sends them nowhere. <strong>OBS</strong> is controlled through a local WebSocket; the OBS password stays on your PC.</p>
 <h2>6. Sharing and sale of data</h2>
-<p>The developer does not collect, sell or share any personal data. The data in section 4 is processed by Google under its own policies.</p>
+<p>Apart from Google Play order information (section 4), the developer does not collect any personal data. The developer does not sell or share any data. The data in section 4 is processed by Google under its own policies.</p>
 <h2>7. Children</h2>
 <p>The app is not directed at children under 13 (under 16 in the EU unless national law says otherwise).</p>
 <h2>8. Your rights</h2>
-<p>Under the GDPR you have the right of access, rectification, erasure, restriction, objection, withdrawal of consent, and the right to lodge a complaint with a supervisory authority. Since the developer holds no data about you, contact Google about advertising data; for anything else write to <strong>marset2787@gmail.com</strong>.</p>
+<p>Under the GDPR you have the right of access, rectification, erasure, restriction, objection, withdrawal of consent, and the right to lodge a complaint with a supervisory authority. Apart from order information the developer holds no data about you, so contact Google about advertising data; for anything else write to <strong>marset2787@gmail.com</strong>.</p>
 <h2>9. Changes</h2>
 <p>Changes will be published on this page with a new effective date.</p>
 </section>
