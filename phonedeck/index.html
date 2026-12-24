@@ -27,8 +27,16 @@
   <h1>PhoneDeck Remote pro PC</h1>
   <p class="lead">Bezplatný program pro Windows, který propojí aplikaci PhoneDeck v telefonu s počítačem. / Free Windows companion for the PhoneDeck Android app.</p>
 
-  <a class="dl" href="https://apps.microsoft.com/detail/9P5D6BGHGL8V">⬇ Získat v Microsoft Store</a>
-  <div class="note">Windows 10 / 11 (64bit) · zdarma · <b>aplikace je právě ve schvalování v Microsoft Store</b> – pokud odkaz ještě nefunguje, zkus to za pár dní.<br>Windows 10 / 11 (64-bit) · free · <b>the app is currently in Microsoft Store review</b> – if the link doesn't work yet, try again in a few days.</div>
+  <a class="dl" id="store" href="https://apps.microsoft.com/detail/9P5D6BGHGL8V">⬇ Otevřít v Microsoft Store</a>
+  <div class="note">Windows 10 / 11 (64bit) · zdarma. Ve Windows se Microsoft Store otevře sám, prohlížeč se jen zeptá na povolení. Když se neotevře, klikni na tlačítko nebo použij <a href="https://apps.microsoft.com/detail/9P5D6BGHGL8V">webovou stránku obchodu</a>.<br>Windows 10 / 11 (64-bit) · free. On Windows the Microsoft Store opens by itself, your browser only asks for permission. If it does not, click the button or use the <a href="https://apps.microsoft.com/detail/9P5D6BGHGL8V">Store web page</a>.</div>
+  <script>
+    // na počítači s Windows rovnou otevřít aplikaci Microsoft Store na stránce PhoneDeck Remote
+    if (/Windows NT/.test(navigator.userAgent)) {
+      var app = 'ms-windows-store://pdp/?ProductId=9P5D6BGHGL8V';
+      document.getElementById('store').href = app;
+      location.href = app;
+    }
+  </script>
 
   <h2>Instalace</h2>
   <div class="step"><div class="n">1</div><div>Na počítači otevři odkaz výše (nebo v aplikaci Microsoft Store vyhledej <b>PhoneDeck Remote</b>) a klikni na <b>Získat / Nainstalovat</b>.</div></div>
