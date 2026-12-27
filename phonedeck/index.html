@@ -17,6 +17,9 @@
   .step { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 16px 18px; margin: 12px 0; display: flex; gap: 14px; }
   .n { width: 32px; height: 32px; flex: none; border-radius: 50%; background: var(--accent); color: #111; font-weight: 800;
        display: flex; align-items: center; justify-content: center; }
+  .test { border: 1px solid var(--accent); border-radius: 16px; padding: 2px 18px 8px; margin: 34px 0 0; }
+  .test h2 { margin-top: 16px; }
+  .btn { display: inline-block; border: 1px solid var(--accent); font-weight: 700; text-decoration: none; padding: 9px 16px; border-radius: 10px; margin-top: 10px; }
   h2 { font-size: 20px; margin: 34px 0 8px; }
   a { color: var(--accent); }
   footer { color: var(--muted); font-size: 13px; margin-top: 40px; border-top: 1px solid var(--line); padding-top: 14px; }
@@ -38,6 +41,14 @@
     }
   </script>
 
+  <section class="test" id="test" lang="cs">
+    <h2>Hledáme testery aplikace pro Android</h2>
+    <p>Než PhoneDeck vyjde veřejně na Google Play, musí ho aspoň 12 lidí testovat 14 dní v kuse. Stačí telefon s Androidem 7 nebo novějším a počítač s Windows 10 nebo 11. Testování je zdarma.</p>
+    <div class="step"><div class="n">1</div><div>Vstup do oficiální testovací skupiny PhoneDecku. Použij stejný účet Google, jaký máš v telefonu.<br><a class="btn" href="https://accounts.google.com/ServiceLogin?continue=https://groups.google.com/g/phonedeck-testers/about">Vstoupit do skupiny</a></div></div>
+    <div class="step"><div class="n">2</div><div>Stejným účtem se přihlas k testu a nainstaluj aplikaci z Google Play.<br><a class="btn" href="https://play.google.com/apps/testing/cz.phonedeck.app.play">Přihlásit se k testu</a></div></div>
+    <p class="note">Zůstaň prosím v testu aspoň 14 dní. Na iPhonu PhoneDeck nefunguje. <a href="#test-en">English below</a></p>
+  </section>
+
   <h2>Instalace</h2>
   <div class="step"><div class="n">1</div><div>Na počítači otevři odkaz výše (nebo v aplikaci Microsoft Store vyhledej <b>PhoneDeck Remote</b>) a klikni na <b>Získat / Nainstalovat</b>.</div></div>
   <div class="step"><div class="n">2</div><div>Program jednou spusť. Pak běží na pozadí a spouští se sám po přihlášení do Windows.</div></div>
@@ -46,6 +57,14 @@
 
   <h2>Odinstalace</h2>
   <p>Nastavení Windows → Aplikace → Nainstalované aplikace → PhoneDeck Remote → Odinstalovat.</p>
+
+  <section class="test" id="test-en" lang="en">
+    <h2>Android testers wanted</h2>
+    <p>Before PhoneDeck can launch on Google Play, at least 12 people need to test it for 14 days in a row. All you need is a phone with Android 7 or newer and a Windows 10 or 11 PC. Testing is free.</p>
+    <div class="step"><div class="n">1</div><div>Join the official PhoneDeck testing group. Use the same Google account as on your phone.<br><a class="btn" href="https://accounts.google.com/ServiceLogin?continue=https://groups.google.com/g/phonedeck-testers/about">Join the group</a></div></div>
+    <div class="step"><div class="n">2</div><div>With the same account, become a tester and install the app from Google Play.<br><a class="btn" href="https://play.google.com/apps/testing/cz.phonedeck.app.play">Become a tester</a></div></div>
+    <p class="note">Please stay in the test for at least 14 days. PhoneDeck does not work on iPhone.</p>
+  </section>
 
   <h2>English</h2>
   <p>Get <b>PhoneDeck Remote</b> from the Microsoft Store (link above), launch it once – it then runs in the background and starts with Windows. Open the PhoneDeck app on your phone: its guide walks you through enabling developer options and USB debugging for your phone brand. Connect the USB cable and allow debugging – the deck opens automatically.</p>
