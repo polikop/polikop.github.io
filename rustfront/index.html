@@ -17,6 +17,10 @@ h2{font-size:24px;margin:40px 0 12px;color:#f08a34}
 .hero{display:grid;gap:24px;align-items:center}
 video{display:block;width:100%;max-width:340px;aspect-ratio:9/16;margin:0 auto;border:4px solid #44464f;background:#000}
 .b{display:block;text-align:center;background:#f08a34;color:#16181d;text-decoration:none;font-size:24px;padding:18px 20px;border:4px solid #ffb56e;border-right-color:#8a4412;border-bottom-color:#8a4412;max-width:440px}
+.b small{display:block;font-size:16px}
+.dole{position:fixed;left:0;right:0;bottom:0;padding:10px 16px;background:#16181df2;border-top:2px solid #44464f}
+.dole .b{max-width:none;padding:12px;font-size:22px}
+.skryt{visibility:hidden}
 .b:hover{background:#ffa04e}.b:focus-visible,a:focus-visible{outline:3px solid #54d0e2;outline-offset:3px}
 .m{color:#b9b3a6;font-size:16px;margin:10px 0 0}
 ul{padding-left:20px;margin:0}li{margin:6px 0}
@@ -24,14 +28,15 @@ ul{padding-left:20px;margin:0}li{margin:6px 0}
 .f img{width:100%;height:auto;display:block;border:4px solid #44464f}
 footer{margin-top:44px;padding-top:16px;border-top:2px solid #44464f;font-size:16px;color:#b9b3a6}
 a{color:#54d0e2}
-@media(min-width:800px){.hero{grid-template-columns:1.25fr 1fr}.logo{margin-left:0}}
+@media(max-width:799px){.logo{width:min(300px,72%);margin-bottom:10px}main{padding:12px 16px 120px}}
+@media(min-width:800px){.dole{display:none}.hero{grid-template-columns:1.25fr 1fr}.logo{margin-left:0}}
 </style></head><body><main>
 <div class="hero"><div>
 <img class="logo" src="logo.png" width="1530" height="600" alt="Rust Front: BotWorks">
 <h1>Postav robota po patrech a pošli ho do boje</h1>
-<p>Strategie ze staré školy pro telefon. Vybereš podvozek, naskládáš na něj zbraně, štíty a zdroj energie a zboříš soupeři velitelství.</p>
-<a class="b" href="https://play.google.com/store/apps/details?id=cz.hra89.rezavafronta">Stáhnout na Google Play</a>
+<a class="b play" href="https://play.google.com/store/apps/details?id=cz.hra89.rezavafronta&amp;referrer=utm_source%3Dweb%26utm_campaign%3Dstart">Stáhnout zdarma<small>na Google Play</small></a>
 <p class="m">Zdarma od 1. ledna 2027. Pro Android 7 a novější. Obsahuje dobrovolné reklamy a nákupy ve hře.</p>
+<p>Strategie ze staré školy pro telefon. Vybereš podvozek, naskládáš na něj zbraně, štíty a zdroj energie a zboříš soupeři velitelství.</p>
 </div>
 <video src="video.mp4" poster="nahled.jpg" controls muted autoplay loop playsinline preload="metadata" aria-label="Ukázka ze hry"></video></div>
 <h2>Co ve hře je</h2>
@@ -43,4 +48,13 @@ a{color:#54d0e2}
 <div class="f"><img src="foto1.jpg" width="640" height="800" loading="lazy" alt="Výbuchy mezi skalami a roboty na zelené mapě"><img src="foto2.jpg" width="640" height="800" loading="lazy" alt="Fúzní bomba na Plutu"><img src="foto3.jpg" width="640" height="800" loading="lazy" alt="Hořící velitelství na ledové mapě"><img src="foto4.jpg" width="640" height="800" loading="lazy" alt="Dva roboti na lávových polích"></div>
 <footer><p><a href="https://www.facebook.com/rustfrontgame">Facebook</a> · <a href="https://www.instagram.com/rustfront001/">Instagram</a> · <a href="../zasady-soukromi.html">Zásady soukromí</a> · <a href="../smazani-dat.html">Smazání dat</a></p>
 <p>Podpora: <a href="mailto:marset2787@gmail.com">marset2787@gmail.com</a></p></footer>
-</main></body></html>
+</main>
+<div class="dole"><a class="b play" href="https://play.google.com/store/apps/details?id=cz.hra89.rezavafronta&amp;referrer=utm_source%3Dweb%26utm_campaign%3Dstart">Stáhnout zdarma</a></div>
+<script>
+// Zdroj návštěvy (jen ?z=reklama) se předá Google Play, který ukáže počty instalací. Nic se tu neukládá.
+if (new URLSearchParams(location.search).get('z') === 'reklama')
+  document.querySelectorAll('.play').forEach(a => a.href = a.href.replace('utm_source%3Dweb', 'utm_source%3Dmeta-reklama'));
+// Spodní tlačítko se ukáže, až když horní odjede z obrazovky.
+const dole = document.querySelector('.dole');
+new IntersectionObserver(e => dole.classList.toggle('skryt', e[0].isIntersecting)).observe(document.querySelector('.hero .play'));
+</script></body></html>
